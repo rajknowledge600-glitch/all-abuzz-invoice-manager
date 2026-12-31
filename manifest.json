@@ -1,12 +1,15 @@
 {
   "name": "All Abuzz — Invoice & GST Manager",
   "short_name": "All Abuzz",
-  "description": "All Abuzz Pest Control Services — Invoice & GST Manager",
+  "description": "Tax Invoice, Pest Control Certificate, GST Ledger & Fast Google Sheet Sync for All Abuzz Pest Control Services",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f1f5f9",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
   "theme_color": "#0f172a",
+  "lang": "en-IN",
+  "categories": ["business", "finance", "productivity"],
   "icons": [
     {
       "src": "./icon-192.png",
